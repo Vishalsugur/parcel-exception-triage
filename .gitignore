@@ -2,7 +2,7 @@
 .env
 # python
 __pycache__/
-*.pyc
+*.pyc 
 .venv/
 venv/
 # generated artefacts (regenerate with the scripts)
