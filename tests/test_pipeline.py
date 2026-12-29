@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 from classifier import classify_offline, _extract, _normalise  # noqa: E402
 from schema import CATEGORIES, URGENCY_LEVELS, TRIAGE_TOOL  # noqa: E402
 
-
+ 
 def test_offline_output_is_schema_valid():
     d = classify_offline("My parcel arrived broken", "customer_email", "en")
     assert d["category"] in CATEGORIES
